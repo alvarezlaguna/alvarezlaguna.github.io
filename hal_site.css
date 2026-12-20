@@ -37,3 +37,9 @@ dl.NoticeRes { margin: 0 0 .9rem; }
 /* PDF / BibTeX icons */
 .Fichier_joint img, .LienBibtex img { height: 16px; vertical-align: middle; opacity: .75; margin-right: .3rem; }
 .Fichier_joint img:hover, .LienBibtex img:hover { opacity: 1; }
+
+/* HalTools' own VisuGen.css sets fonts on inner elements: force the site font */
+#res_script, #res_script dd, #res_script dl, #res_script p, #res_script a, #res_script i, #res_script span {
+  font-family: Georgia, "Times New Roman", serif !important;
+}
+#res_script .SousRubrique, #res_script .article a { font-family: system-ui, -apple-system, sans-serif !important; }
